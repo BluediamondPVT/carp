@@ -1,26 +1,60 @@
-@import "tailwindcss";
-
+/* Global styles - Bhadohi Carpet Centre */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --tl-color-theme-primary: #CAA05C;
+  --tl-color-heading-primary: #191919;
+  --tl-color-text-body: #4D4D52;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f6f6f6 !important;
+  color: #4D4D52;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Ensure Antra slider and animated elements are immediately visible */
+.slider-section {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+[data-animation] {
+  opacity: 1 !important;
+}
+
+/* Custom logo styling if not loaded */
+.custom-brand-logo {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+}
+.custom-brand-logo .brand-main {
+  font-family: 'Cal Sans', serif;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #ffffff;
+  line-height: 1.1;
+}
+.custom-brand-logo .brand-sub {
+  font-family: 'Golos Text', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #CAA05C;
+  line-height: 1;
+}
+
+/* Mobile drawer classes */
+.mobile-side-menu.is-open {
+  right: 0 !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+.mobile-side-menu-overlay.is-open {
+  visibility: visible !important;
+  opacity: 1 !important;
 }
